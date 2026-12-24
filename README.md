@@ -13,6 +13,14 @@ pape@github ~ $ cat about.txt
 Je construis des applications de gestion : Next.js, React, Laravel, Flutter.
 
 ```console
+pape@github ~ $ cat projets.txt
+```
+
+**Xassida Day** · Next.js, Laravel
+
+L'application d'une journée de khassida : programme des kourels, direct vers par vers, replays, lecture à distance et gestion. Dépôt privé.
+
+```console
 pape@github ~ $ ./links.sh
 ```
 
